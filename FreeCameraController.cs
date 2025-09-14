@@ -12,7 +12,7 @@ public class FreeCameraController : MonoBehaviour
     {
         var e = transform.eulerAngles;
         yaw = e.y; pitch = e.x;
-        Cursor.lockState = CursorLockMode.Locked;
+        Cursor.lockState = CursorLockMode.None;
     }
 
     void Update()
